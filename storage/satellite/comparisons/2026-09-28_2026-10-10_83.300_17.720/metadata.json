@@ -1,0 +1,19 @@
+{
+  "status": "suspected_loss",
+  "previous_date": "2026-09-28",
+  "current_date": "2026-10-10",
+  "previous_scene": "S2C_MSIL2A_20260928T044701_N0513_R076_T44QQE_20260928T090307",
+  "current_scene": "S2A_MSIL2A_20261010T045231_N0513_R076_T44QQE_20261010T095406",
+  "valid_fraction_both": 0.993,
+  "vegetation_threshold": 0.3,
+  "previous_vegetation_ha": 1149.55,
+  "current_vegetation_ha": 1051.75,
+  "vegetation_change_ha": -97.8,
+  "vegetation_change_percent": -8.51,
+  "mean_ndvi_previous": 0.461,
+  "mean_ndvi_current": 0.389,
+  "regional_ndvi_shift": -0.069,
+  "loss_candidate_ha": 31.46,
+  "loss_candidate_percent_of_previous": 2.74,
+  "note": "NDVI decline is a candidate signal, not proof of deforestation. Seasonality, harvest, construction and residual cloud can all cause it."
+}
